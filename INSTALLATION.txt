@@ -1,0 +1,9 @@
+1. Android Studio > New Project > Empty Views Activity
+   Name: CurrencyConverter | Package: com.example.currencyconverter | Language: Kotlin | Min SDK: API 24
+2. Dans app/build.gradle.kts, ajouter dans android { ... } :
+       buildFeatures { viewBinding = true }
+   puis Sync Gradle.
+3. Copier/remplacer dans le projet les fichiers de app/src/main/ (manifeste, MainActivity.kt,
+   values/strings.xml, values/colors.xml, layout/*, drawable/*).
+4. Si le nom du thème dans themes.xml n'est pas Theme.CurrencyConverter, adapter android:theme dans le manifeste.
+5. Run. Faire les 4 captures, les placer dans screenshots/, puis git init / commit / push.
